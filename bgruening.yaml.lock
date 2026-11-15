@@ -122,6 +122,7 @@ tools:
   - 6d8444408ff1
   - 6d8be3337e2a
   - 80b0055ba314
+  - a069e75a344f
   - a6318f87f2cd
   - abba05ead5d7
   - d6ede73082da
@@ -1327,6 +1328,7 @@ tools:
   revisions:
   - 21ee409e6cde
   - 3e22bda128be
+  - 4c6c819d5acb
   - 7939ae8c5fd5
   tool_panel_section_label: Machine Learning
 - name: graphmap_align
