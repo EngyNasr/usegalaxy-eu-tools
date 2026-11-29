@@ -195,6 +195,7 @@ tools:
   - cd256484eb1a
   - de24438c9988
   - e27815e82dd4
+  - e3c10e66ef8f
   tool_panel_section_label: Assembly
 - name: instagraal
   owner: bgruening
