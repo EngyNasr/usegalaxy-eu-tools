@@ -2217,6 +2217,7 @@ tools:
   - 4fa18320d29b
   - 5801eff9ac7e
   - 5e9fb41c56a4
+  - 6ee0065a5eef
   - 89be90465e11
   - 912a8ff07fc9
   - a531317a3527
@@ -2764,6 +2765,7 @@ tools:
   - 48b49c5b3427
   - 9f9d39f582f3
   - b8827c571fbd
+  - c538f98f8091
   - eb1e95f88e96
   - fdbcc560c691
   tool_panel_section_label: RAD-seq
@@ -2772,6 +2774,7 @@ tools:
   revisions:
   - 4cce81af50a8
   - a4ec4f620a77
+  - b5109fabf739
   - b6de94f2edc0
   - c2e3eca527c2
   - e5c97f09fe06
@@ -2816,6 +2819,7 @@ tools:
   - 1bd61efeff47
   - 40cde06ae34a
   - 5bd1418f4227
+  - 8cb86eb7dac1
   - be3df81c0353
   - dab92afa0c98
   tool_panel_section_label: RAD-seq
@@ -2843,6 +2847,7 @@ tools:
 - name: stacks_populations
   owner: iuc
   revisions:
+  - 2d61833dd0fe
   - 45db1ba16163
   - 47e83073b7a1
   - 95286af4139b
